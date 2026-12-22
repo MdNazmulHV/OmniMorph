@@ -1,0 +1,12 @@
+[package]
+name = "security-guard"
+version = "0.2.0"
+edition = "2021"
+description = "OmniMorph input guard: magic-byte sniffing, size and zip-bomb limits, SSRF URL checks"
+
+[lib]
+name = "security_guard"
+path = "src/lib.rs"
+
+[dependencies]
+thiserror = "2.0.3"
