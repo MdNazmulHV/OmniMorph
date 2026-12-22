@@ -1,43 +1,63 @@
 # BUILD_STATE
 
-Last updated: 2026-12-18
+Last updated: 2026-12-23
 
 ## Phase 1: The Kernel - DONE, verified
 
-- crates/core-catalog extracted from the Gemini OmniMorph chat, including the later +35 tool expansion inserted into tools.rs
-- Fixes applied after extraction, because the Gemini code did not compile as written:
-  - FormatInfo cannot derive Deserialize with &'static fields, removed that derive
-  - Same-format utility tools are penalised in the format graph so dedicated convert tools win
-  - The fbx to obj test now asserts the correct one-hop mesh-convert path
-  - Clippy io_other_error fix in codegen.rs
-- Verified locally with Rust stable:
-  - cargo fmt --all -- --check: pass
-  - cargo test --workspace --all-features: 4 passed, 0 failed
-  - cargo clippy --workspace --all-targets -- -D warnings: pass
-  - cargo build --release -p core-catalog: pass
-  - omnimorph-codegen generated apps/web/src/lib/catalog.gen.ts with 280 tools
+- crates/core-catalog: 280-tool registry, MIME map, Dijkstra format
+  graph, tri-plane cost router, presets, TypeScript codegen.
+- Extracted from the Gemini OmniMorph chat on 2026-12-18, compile
+  fixes applied and recorded in git history.
 
-## Phase 2: Security guard - NOT STARTED
+## Phase 2: Security guard - DONE, verified 2026-12-23
 
-Blueprint only. No code yet.
+- crates/security-guard: magic-byte sniffing for png, jpg, gif, webp,
+  bmp, pdf, zip, mp3, mp4, wav, gz; extension mismatch rejection;
+  100 MB default size cap; zip entry count, uncompressed size and
+  compression ratio limits parsed from the central directory;
+  path traversal rejection; SSRF URL checks blocking loopback,
+  private, link-local, CGNAT and metadata addresses.
+- 4 unit tests pass. CLI rejects a PNG renamed to .jpg, verified live.
 
-## Phase 3: WASM codecs - NOT STARTED
+## Phase 3: Image codecs - DONE for five formats, verified 2026-12-23
 
-Blueprint only. No code yet. This is the phase that makes image conversion actually run in the browser.
+- crates/image-engine on the image crate: PNG, JPEG, WebP, GIF, BMP
+  decode and encode, JPEG quality, max-dimension resize, 100 megapixel
+  pixel-bomb cap. WebP encode is lossless in this engine.
+- 3 unit tests pass, including round-trip decode of every output.
+- Browser conversion uses Canvas today. A WASM build of the Rust
+  engine is not done yet.
 
 ## Phase 4: Python workers - NOT STARTED
 
-Blueprint only. No code yet.
+Blueprint only. No PDF, office, OCR or AI worker code yet. Those
+catalog tools are planned, not working.
 
-## Phase 5: Web app, API, SDKs - NOT STARTED
+## Phase 5: Web app - DONE, API and SDKs NOT STARTED
 
-Only the generated catalog.gen.ts exists. No SvelteKit app, gateway or SDK code yet.
+- apps/web: static converter, drag-drop batch PNG/JPG/WebP with
+  quality and resize, per-file errors, before and after sizes.
+- Catalog section reads catalog.json generated from the Rust
+  registry: 280 tools, 7 live, 1 partial, 272 planned, labelled
+  honestly per tool with search and filters.
+- No API, gateway or SDK code yet.
 
-## Phase 6: Deployment and E2E verification - NOT STARTED
+## Phase 6: Deployment and E2E - PARTIAL
 
-No Docker, Cloudflare, Vercel or Neon deployment exists. Neon in the Gemini spec meant ARM NEON SIMD and the Gemini Neon model, not a Neon Postgres database.
+- GitHub Actions CI: fmt, test, clippy with warnings denied, release
+  build, CLI smoke test, web syntax and catalog check.
+- Verified locally 2026-12-23: cargo test 11 passed, clippy clean,
+  release binary 2.5 MB, PNG to JPG 127006 to 6651 bytes at quality
+  80, PNG to WebP resized 160x120, JPG back to PNG, plan paths for
+  png to webp and drawio to docx.
+- Web conversion is syntax and unit checked and served over HTTP;
+  a live in-browser conversion pass is still owed.
 
 ## Source notes
 
 - Architecture and master prompt were planned in Gemini, as intended.
-- The MBSTU account chat "Start phrase one." could not be audited because it is too large to load in Gemini. If it is exported later, its contents should be reconciled against this state before claiming any later phase is done.
+- The MBSTU account chat "Start phrase one." could not be audited
+  because it is too large to load in Gemini. If it is exported later,
+  reconcile it against this state before claiming any phase is done.
+- Neon in the Gemini spec meant ARM NEON SIMD and the Gemini Neon
+  model, not a Neon Postgres database. No database is used.
