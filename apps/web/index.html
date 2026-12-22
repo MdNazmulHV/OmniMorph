@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniMorph - Local Image Converter</title>
+<meta name="description" content="Convert PNG, JPG and WebP images in your browser. Files never leave your device. No upload, no account.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A192F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%2300B4D8' stroke-width='7'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">OMNIMORPH</p>
+    <h1>Convert images.<br>Files never leave your device.</h1>
+    <p class="lede">PNG, JPG and WebP conversion runs entirely in this browser tab. No upload, no account, no server copy.</p>
+    <ul class="hero-points">
+      <li>Works offline once loaded</li>
+      <li>Batch conversion</li>
+      <li>Free, no watermark</li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card" aria-labelledby="converter-title">
+    <h2 id="converter-title">Image converter</h2>
+
+    <div id="dropzone" class="dropzone" tabindex="0" role="button"
+         aria-label="Drop images here, or press Enter to choose files">
+      <p class="dropzone-title">Drop images here</p>
+      <p class="dropzone-sub">or</p>
+      <label class="btn btn-primary" for="file-input">Choose files</label>
+      <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/avif,image/*" multiple hidden>
+      <p class="dropzone-note">Input: PNG, JPG, WebP, GIF, BMP, AVIF and other images your browser can open. Output: PNG, JPG or WebP. Animated images convert as a single frame.</p>
+    </div>
+
+    <div class="settings">
+      <div class="field">
+        <label for="format">Convert to</label>
+        <select id="format">
+          <option value="webp" selected>WebP</option>
+          <option value="jpg">JPG</option>
+          <option value="png">PNG</option>
+        </select>
+      </div>
+      <div class="field field-wide">
+        <label for="quality">Quality <span id="quality-value" class="quality-value">85</span></label>
+        <input id="quality" type="range" min="10" max="100" step="1" value="85">
+        <p id="quality-note" class="field-note">Applies to JPG and WebP. PNG is lossless.</p>
+      </div>
+      <div class="field">
+        <label for="max-width">Max width (px, optional)</label>
+        <input id="max-width" type="number" min="1" step="1" placeholder="No resize">
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="convert-all" class="btn btn-primary" type="button" disabled>Convert all</button>
+      <button id="download-all" class="btn" type="button" disabled>Download all converted</button>
+      <button id="clear-all" class="btn btn-ghost" type="button" disabled>Clear all</button>
+      <p id="summary" class="summary" aria-live="polite"></p>
+    </div>
+
+    <p id="empty-state" class="empty-state">No files yet. Add an image above to start.</p>
+    <ul id="file-list" class="file-list"></ul>
+  </section>
+
+  <section class="card" aria-labelledby="catalog-title">
+    <h2 id="catalog-title">Tool catalog</h2>
+    <p class="catalog-intro">
+      The OmniMorph registry lists <strong id="catalog-total">280</strong> planned tools.
+      Honest status: <strong id="catalog-live">7</strong> run in your browser today,
+      <strong id="catalog-partial">1</strong> runs in a simpler browser form,
+      and the rest are registry entries waiting for their engines. Nothing here is claimed as working before it works.
+    </p>
+    <div class="settings">
+      <div class="field field-wide">
+        <label for="catalog-search">Search tools</label>
+        <input id="catalog-search" type="search" placeholder="Try: webp, resize, pdf, audio">
+      </div>
+      <div class="field">
+        <label for="catalog-category">Category</label>
+        <select id="catalog-category"><option value="">All categories</option></select>
+      </div>
+      <div class="field">
+        <label for="catalog-status">Status</label>
+        <select id="catalog-status">
+          <option value="">All statuses</option>
+          <option value="live">Runs in browser</option>
+          <option value="partial">Simpler browser version</option>
+          <option value="planned">Planned</option>
+        </select>
+      </div>
+    </div>
+    <p id="catalog-count" class="summary" aria-live="polite">Loading catalog...</p>
+    <ul id="catalog-list" class="catalog-list"></ul>
+  </section>
+
+  <section class="card note-card" aria-labelledby="privacy-title">
+    <h2 id="privacy-title">How it works</h2>
+    <p>Your browser decodes each image, redraws it on a canvas at the size you chose, and encodes the result as PNG, JPG or WebP. The file is created on your device and downloaded from memory. OmniMorph has no upload endpoint for this converter.</p>
+    <p>Metadata such as EXIF and GPS is not copied into converted files. Transparency is kept for PNG and WebP, and flattened onto white for JPG.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>OmniMorph</strong> - files never leave your device.</p>
+    <p class="footer-sub">Phase 1 kernel and browser converter. The wider tool registry is planned work, labelled as planned above.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
