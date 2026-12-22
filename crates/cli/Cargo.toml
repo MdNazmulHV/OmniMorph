@@ -1,0 +1,14 @@
+[package]
+name = "omnimorph-cli"
+version = "0.2.0"
+edition = "2021"
+description = "OmniMorph command line converter"
+
+[[bin]]
+name = "omnimorph"
+path = "src/main.rs"
+
+[dependencies]
+core-catalog = { path = "../core-catalog" }
+security-guard = { path = "../security-guard" }
+image-engine = { path = "../image-engine" }
