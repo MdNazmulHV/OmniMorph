@@ -1,3 +1,8 @@
 [workspace]
 resolver = "2"
-members = ["crates/core-catalog"]
+members = [
+    "crates/core-catalog",
+    "crates/security-guard",
+    "crates/image-engine",
+    "crates/cli",
+]
