@@ -1,0 +1,4110 @@
+{
+ "generated_from": "src/lib/catalog.gen.ts",
+ "count": 280,
+ "live_count": 7,
+ "partial_count": 1,
+ "tools": [
+  {
+   "slug": "img-compress-smart",
+   "title": "Smart Image Compressor",
+   "description": "Perceptual compression using MozJPEG, OxiPNG, WebP, and AVIF encoders",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "webp",
+    "jpg",
+    "png",
+    "avif",
+    "jxl"
+   ],
+   "status": "partial"
+  },
+  {
+   "slug": "img-resize",
+   "title": "Precision Image Resizer",
+   "description": "Resize images with Lanczos3 or Mitchell resampling and aspect ratio lock",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "webp",
+    "jpg",
+    "png",
+    "avif",
+    "jxl"
+   ],
+   "status": "live"
+  },
+  {
+   "slug": "img-crop",
+   "title": "Aspect Ratio Cropper",
+   "description": "Crop images to exact pixel coordinates or social media aspect ratios",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "webp",
+    "jpg",
+    "png",
+    "avif",
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-rotate-flip",
+   "title": "Rotate & Flip Image",
+   "description": "Lossless 90-degree rotations, arbitrary angle tilt, and horizontal/vertical mirror",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "webp",
+    "jpg",
+    "png",
+    "avif",
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-watermark",
+   "title": "Batch Image Watermark",
+   "description": "Overlay tiled or positioned text and logo watermarks with opacity control",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "webp",
+    "jpg",
+    "png",
+    "avif",
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-strip-exif",
+   "title": "EXIF & GPS Privacy Scrubber",
+   "description": "Remove camera serial numbers, GPS coordinates, and ICC tags cleanly",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "tiff"
+   ],
+   "output_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-color-grade",
+   "title": "Color Matrix & LUT Grader",
+   "description": "Adjust exposure, contrast, saturation, warmth, and 3D LUT color curves",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "webp",
+    "jpg",
+    "png",
+    "avif",
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-sharpen-denoise",
+   "title": "Unsharp Mask & Bilateral Denoise",
+   "description": "Enhance micro-contrast and remove chroma noise in Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "webp",
+    "jpg",
+    "png",
+    "avif",
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-deskew",
+   "title": "Document Scan Auto-Deskew",
+   "description": "Detect page rotation angle via Hough projection and straighten tilted scans",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "tiff"
+   ],
+   "output_exts": [
+    "png",
+    "jpg",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-svg-sanitize",
+   "title": "SVG Optimizer & XXE Sanitizer",
+   "description": "Strip malicious scripts/entities and minify SVG paths via SVGO",
+   "category": "image",
+   "input_exts": [
+    "svg"
+   ],
+   "output_exts": [
+    "svg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-raster-to-svg",
+   "title": "Raster to Vector Tracer (VTracer)",
+   "description": "Convert logos and raster artwork into clean multi-color SVG paths",
+   "category": "image",
+   "input_exts": [
+    "png",
+    "jpg",
+    "webp",
+    "bmp"
+   ],
+   "output_exts": [
+    "svg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-seam-carve",
+   "title": "Content-Aware Seam Carving",
+   "description": "Retarget image aspect ratios without distorting focal subjects (Caire)",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "jpg",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-ico-favicon",
+   "title": "Multi-Size Favicon & ICO Builder",
+   "description": "Generate multi-resolution 16x16 to 256x256 Windows ICO bundles",
+   "category": "image",
+   "input_exts": [
+    "png",
+    "jpg",
+    "webp",
+    "svg"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-svg-rasterize",
+   "title": "SVG High-DPI Rasterizer",
+   "description": "Render scalable SVG graphics into crisp PNG, WebP, or JPG at custom DPI",
+   "category": "image",
+   "input_exts": [
+    "svg"
+   ],
+   "output_exts": [
+    "png",
+    "webp",
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-heic-convert",
+   "title": "Apple HEIC/HEIF Decoder",
+   "description": "Convert iPhone HEIC photos to JPG, PNG, WebP, or AVIF with full color fidelity",
+   "category": "image",
+   "input_exts": [
+    "heic"
+   ],
+   "output_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-raw-develop",
+   "title": "Camera RAW Developer (DNG/CR2/NEF/ARW)",
+   "description": "Demosaic and tone-map digital camera RAW negatives to 16-bit TIFF, PNG, or JPG",
+   "category": "image",
+   "input_exts": [
+    "dng"
+   ],
+   "output_exts": [
+    "jpg",
+    "png",
+    "tiff",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-psd-flatten",
+   "title": "Adobe PSD Layer Flattener",
+   "description": "Render multi-layer Photoshop PSD files to PNG, JPG, WebP, or TIFF",
+   "category": "image",
+   "input_exts": [
+    "psd"
+   ],
+   "output_exts": [
+    "png",
+    "jpg",
+    "webp",
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-gif-optimize",
+   "title": "Animated GIF Lossy Optimizer",
+   "description": "Reduce animated GIF size via frame-diff transparency and 256-color quantization",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "gif",
+    "webp",
+    "apng"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-apng-maker",
+   "title": "Animated APNG & WebP Assembler",
+   "description": "Combine sequential PNG/WebP frames or convert GIF to 24-bit alpha APNG",
+   "category": "image",
+   "input_exts": [
+    "gif",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "apng",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-palette-extract",
+   "title": "Dominant Color Palette Extractor",
+   "description": "Extract quantized hex/RGB brand color swatches into JSON or CSS variables",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "avif",
+    "jxl",
+    "qoi",
+    "bmp",
+    "tiff"
+   ],
+   "output_exts": [
+    "json"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-merge",
+   "title": "Merge PDF Documents",
+   "description": "Combine multiple PDF files in exact sequence with bookmark preservation",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-split",
+   "title": "Split & Extract PDF Pages",
+   "description": "Extract custom page ranges or split every page into individual PDFs",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf",
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-compress",
+   "title": "PDF Structural & DPI Compressor",
+   "description": "Downsample embedded raster images and deduplicate PDF object streams",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-rotate",
+   "title": "Rotate PDF Pages",
+   "description": "Rotate all or selected PDF pages by 90, 180, or 270 degrees",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-protect-encrypt",
+   "title": "AES-256 PDF Encryption",
+   "description": "Lock PDFs with open passwords and granular print/copy permissions",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-unlock-decrypt",
+   "title": "Decrypt Authorized PDF",
+   "description": "Remove password restrictions from PDFs you own",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-watermark",
+   "title": "PDF Diagonal Stamp & Watermark",
+   "description": "Stamp vector text watermarks across every page of a PDF",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-page-numbers",
+   "title": "Add PDF Page Numbers",
+   "description": "Insert formatted Bates or footer page numbers across PDF documents",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-flatten",
+   "title": "Flatten PDF Forms & Annotations",
+   "description": "Bake interactive AcroForm fields and comments into static page content",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-repair",
+   "title": "Repair Corrupted PDF XRef Table",
+   "description": "Rebuild broken cross-reference tables and recover damaged PDF streams",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-extract-images",
+   "title": "Extract Embedded PDF Images",
+   "description": "Losslessly extract all original raster images inside a PDF into a ZIP archive",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-extract-text",
+   "title": "Extract Plain Text from PDF",
+   "description": "Dump structured UTF-8 text from digital PDFs in pure Rust WASM",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "txt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-to-images",
+   "title": "Render PDF Pages to Images",
+   "description": "Rasterize PDF pages into high-DPI PNG, JPG, or WebP images",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "png",
+    "jpg",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "images-to-pdf",
+   "title": "Compile Images to Multi-Page PDF",
+   "description": "Assemble JPG, PNG, and WebP images into a clean A4/Letter or fitted PDF",
+   "category": "pdf_docs",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "tiff"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-to-docx",
+   "title": "PDF to Editable Word (DOCX)",
+   "description": "Reconstruct paragraphs, tables, and layout from PDF into DOCX",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "docx"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "office-doc-to-pdf",
+   "title": "Word & ODT Document to PDF",
+   "description": "Headless LibreOffice rendering of DOCX, DOC, ODT, and RTF to PDF",
+   "category": "pdf_docs",
+   "input_exts": [
+    "docx",
+    "odt",
+    "rtf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "office-sheet-to-pdf",
+   "title": "Excel & ODS Spreadsheet to PDF",
+   "description": "Render XLSX and ODS workbooks cleanly to paginated PDF",
+   "category": "pdf_docs",
+   "input_exts": [
+    "xlsx",
+    "ods"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "office-slide-to-pdf",
+   "title": "PowerPoint & ODP Slides to PDF",
+   "description": "Convert PPTX and ODP slide decks to crisp vector PDF handouts",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pptx",
+    "odp"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "md-to-pdf",
+   "title": "Markdown to Typeset PDF (Pandoc)",
+   "description": "Compile GitHub-flavored Markdown with tables and math into PDF via XeLaTeX",
+   "category": "pdf_docs",
+   "input_exts": [
+    "md"
+   ],
+   "output_exts": [
+    "pdf",
+    "docx",
+    "html",
+    "epub"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "tex-to-pdf",
+   "title": "LaTeX Source to PDF (XeLaTeX)",
+   "description": "Compile Unicode LaTeX academic manuscripts to publication-grade PDF",
+   "category": "pdf_docs",
+   "input_exts": [
+    "tex"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ebook-convert",
+   "title": "eBook Converter (EPUB / MOBI / PDF)",
+   "description": "Convert and reflow eBooks across EPUB, MOBI, AZW3, and PDF via Calibre",
+   "category": "pdf_docs",
+   "input_exts": [
+    "epub",
+    "mobi",
+    "pdf"
+   ],
+   "output_exts": [
+    "epub",
+    "mobi",
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "iwork-convert",
+   "title": "Apple iWork (Pages / Numbers / Keynote)",
+   "description": "Extract previews and convert Apple Pages, Numbers, and Keynote files to PDF/Office",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pages",
+    "numbers",
+    "key"
+   ],
+   "output_exts": [
+    "pdf",
+    "docx",
+    "xlsx",
+    "pptx"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "drawio-export",
+   "title": "Draw.io Diagram Exporter",
+   "description": "Render .drawio XML architecture diagrams to SVG, PDF, or PNG",
+   "category": "pdf_docs",
+   "input_exts": [
+    "drawio"
+   ],
+   "output_exts": [
+    "pdf",
+    "svg",
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "email-convert",
+   "title": "Email Archive (EML / MSG) to PDF",
+   "description": "Render email headers, HTML body, and inline attachments into PDF or HTML",
+   "category": "pdf_docs",
+   "input_exts": [
+    "eml"
+   ],
+   "output_exts": [
+    "pdf",
+    "html"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-compress-h264",
+   "title": "H.264 / HEVC Video Compressor",
+   "description": "Shrink video file sizes using CRF two-pass rate control with AAC audio",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-trim-cut",
+   "title": "Frame-Accurate Video Trimmer",
+   "description": "Cut video clips by start and end timestamps with optional stream copy",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-merge-concat",
+   "title": "Merge & Concatenate Videos",
+   "description": "Join multiple clips seamlessly with automatic resolution normalization",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "mp4",
+    "mkv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-resize-scale",
+   "title": "Video Resolution Scaler",
+   "description": "Downscale 4K footage to 1080p, 720p, or vertical 9:16 social dimensions",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-extract-audio",
+   "title": "Extract Audio Track from Video",
+   "description": "Demux or transcode video soundtracks to FLAC, WAV, MP3, or Opus",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "flac",
+    "wav",
+    "mp3",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-mute-audio",
+   "title": "Strip Audio Track from Video",
+   "description": "Remove audio streams completely with zero video re-encoding",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-burn-subtitles",
+   "title": "Hardcode / Burn Subtitles",
+   "description": "Render SRT or ASS styled subtitles directly into video frames",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "mp4",
+    "mkv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-to-gif",
+   "title": "High-Palette Video to GIF / WebP",
+   "description": "Two-pass custom palette generation for crisp, smooth animated GIFs",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "gif",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-thumbnail-extract",
+   "title": "Extract Video Keyframe Thumbnails",
+   "description": "Capture full-resolution PNG/JPG stills at specific timestamps",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "webm",
+    "mkv",
+    "mov",
+    "avi"
+   ],
+   "output_exts": [
+    "png",
+    "jpg",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "tgs-sticker-convert",
+   "title": "Telegram TGS Lottie Sticker Converter",
+   "description": "Render vector .tgs Telegram stickers to transparent WebM, GIF, or APNG",
+   "category": "video",
+   "input_exts": [
+    "tgs"
+   ],
+   "output_exts": [
+    "webm",
+    "gif",
+    "apng",
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-normalize-lufs",
+   "title": "EBU R128 Loudness Normalizer",
+   "description": "Normalize podcast and music tracks to exact -14 or -16 LUFS broadcast targets",
+   "category": "audio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "output_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-trim-cut",
+   "title": "Precision Audio Cutter",
+   "description": "Trim audio files cleanly with optional fade-in and fade-out ramps",
+   "category": "audio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "output_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-merge-join",
+   "title": "Join & Concatenate Audio Tracks",
+   "description": "Merge multiple audio tracks into a single continuous file",
+   "category": "audio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "output_exts": [
+    "flac",
+    "mp3",
+    "wav",
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-noise-reduce",
+   "title": "Spectral Voice Denoiser",
+   "description": "Suppress background hum, fan noise, and hiss using FFT spectral gating",
+   "category": "audio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "output_exts": [
+    "flac",
+    "wav",
+    "mp3",
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-pitch-tempo",
+   "title": "Pitch & Tempo Shifter",
+   "description": "Adjust playback speed without chipmunk pitch distortion via Rubberband/asetrate",
+   "category": "audio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "output_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-waveform-png",
+   "title": "Audio Waveform Visualizer PNG",
+   "description": "Generate high-resolution transparent waveform PNG renders from audio tracks",
+   "category": "audio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "ogg",
+    "opus",
+    "aac",
+    "m4a"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "sub-convert",
+   "title": "Subtitle Format Converter (SRT / ASS / VTT)",
+   "description": "Convert and re-encode subtitle timing tracks across SRT, ASS, and WebVTT",
+   "category": "audio",
+   "input_exts": [
+    "srt",
+    "ass",
+    "vtt"
+   ],
+   "output_exts": [
+    "srt",
+    "ass",
+    "vtt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "sub-shift-sync",
+   "title": "Subtitle Timestamp Shift & Sync",
+   "description": "Offset subtitle cues forward or backward by exact milliseconds",
+   "category": "audio",
+   "input_exts": [
+    "srt",
+    "ass",
+    "vtt"
+   ],
+   "output_exts": [
+    "srt",
+    "ass",
+    "vtt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "url-media-fetch",
+   "title": "URL & Media Stream Ingestor",
+   "description": "Download direct files or extract video/audio streams safely via SSRF-locked yt-dlp",
+   "category": "video",
+   "input_exts": [
+    "txt",
+    "json"
+   ],
+   "output_exts": [
+    "mp4",
+    "mkv",
+    "flac",
+    "mp3",
+    "srt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-bg-remove",
+   "title": "AI Background Remover (BiRefNet / RMBG)",
+   "description": "Hair-level subject segmentation outputting transparent PNG or WebP",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-gif-bg-remove",
+   "title": "Animated GIF Background Remover",
+   "description": "Frame-consistent neural matting for animated GIFs and WebP loops",
+   "category": "ai_studio",
+   "input_exts": [
+    "gif",
+    "webp"
+   ],
+   "output_exts": [
+    "webp",
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-upscale-2x",
+   "title": "AI Super-Resolution 2x (Real-ESRGAN)",
+   "description": "Reconstruct crisp textures and edges at 2x resolution without ringing",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "webp",
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-upscale-4x",
+   "title": "AI Super-Resolution 4x (Real-ESRGAN)",
+   "description": "Upscale low-resolution photos and artwork 4x for large-format print",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "webp",
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-denoise-restore",
+   "title": "Neural Image Denoiser (NAFNet / SCUNet)",
+   "description": "Remove heavy low-light ISO grain and JPEG block artifacts",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "webp",
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-inpaint-erase",
+   "title": "AI Magic Eraser & Object Removal (LaMa)",
+   "description": "Erase unwanted objects, text, or blemishes using Fourier convolution inpainting",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "webp",
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-outpaint-expand",
+   "title": "AI Canvas Outpaint Expander",
+   "description": "Extend image borders seamlessly to fit new aspect ratios",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "webp",
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-face-blur-privacy",
+   "title": "Auto Face Detection & Privacy Blur",
+   "description": "Automatically detect all faces in photos and apply Gaussian or pixel blur",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-face-restore",
+   "title": "Portrait Face Restoration (CodeFormer)",
+   "description": "Recover facial detail in blurry or vintage portraits",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "jpg",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-ocr-searchable-pdf",
+   "title": "OCR Scanned PDF to Searchable PDF",
+   "description": "Inject an invisible selectable text layer onto scanned PDFs via PaddleOCR",
+   "category": "ai_studio",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-ocr-markdown",
+   "title": "Image & Scan to Structured Markdown OCR",
+   "description": "Extract paragraphs and tables from screenshots or scans into Markdown",
+   "category": "ai_studio",
+   "input_exts": [
+    "png",
+    "jpg",
+    "webp",
+    "pdf"
+   ],
+   "output_exts": [
+    "md",
+    "txt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-transcribe-srt",
+   "title": "Whisper Speech-to-Subtitle (SRT / VTT)",
+   "description": "Transcribe audio or video into timestamped SRT or WebVTT captions",
+   "category": "ai_studio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "m4a",
+    "opus",
+    "mp4",
+    "mkv",
+    "webm"
+   ],
+   "output_exts": [
+    "srt",
+    "vtt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-transcribe-txt",
+   "title": "Whisper Speech-to-Text Transcript",
+   "description": "Generate clean punctuation-restored transcripts in TXT or JSON with word timings",
+   "category": "ai_studio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "m4a",
+    "opus",
+    "mp4",
+    "mkv",
+    "webm"
+   ],
+   "output_exts": [
+    "txt",
+    "json"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "mesh-convert",
+   "title": "3D Mesh Format Converter (GLB / OBJ / STL / FBX)",
+   "description": "Convert 3D models across glTF 2.0, Wavefront OBJ, STL, FBX, and PLY",
+   "category": "mesh_cad",
+   "input_exts": [
+    "glb",
+    "gltf",
+    "obj",
+    "stl",
+    "fbx",
+    "ply"
+   ],
+   "output_exts": [
+    "glb",
+    "gltf",
+    "obj",
+    "stl",
+    "ply"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "mesh-decimate-simplify",
+   "title": "3D Polygon Mesh Decimator",
+   "description": "Reduce triangle count for real-time WebGL and mobile 3D performance",
+   "category": "mesh_cad",
+   "input_exts": [
+    "glb",
+    "gltf",
+    "obj",
+    "stl",
+    "ply"
+   ],
+   "output_exts": [
+    "glb",
+    "obj",
+    "stl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "mesh-turntable-render",
+   "title": "3D Model Headless Preview & Turntable",
+   "description": "Render studio-lit PNG thumbnail or 360-degree MP4 turntable video of any 3D mesh",
+   "category": "mesh_cad",
+   "input_exts": [
+    "glb",
+    "gltf",
+    "obj",
+    "stl",
+    "fbx",
+    "ply"
+   ],
+   "output_exts": [
+    "png",
+    "mp4"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "cad-dxf-export",
+   "title": "CAD DXF/DWG to Vector SVG & PDF",
+   "description": "Plot AutoCAD DXF and DWG blueprints with layer lineweights to SVG, PDF, or PNG",
+   "category": "mesh_cad",
+   "input_exts": [
+    "dxf",
+    "dwg"
+   ],
+   "output_exts": [
+    "svg",
+    "pdf",
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "data-csv-json",
+   "title": "Bidirectional CSV <-> JSON Transformer",
+   "description": "Stream-parse large CSV tables to typed JSON arrays or flatten JSON to CSV",
+   "category": "data_dev",
+   "input_exts": [
+    "csv",
+    "json"
+   ],
+   "output_exts": [
+    "json",
+    "csv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "data-json-yaml-toml",
+   "title": "Config Converter (JSON / YAML / TOML / XML)",
+   "description": "Convert structured configuration files losslessly across JSON, YAML, TOML, and XML",
+   "category": "data_dev",
+   "input_exts": [
+    "json",
+    "yaml",
+    "toml",
+    "xml"
+   ],
+   "output_exts": [
+    "json",
+    "yaml",
+    "toml",
+    "xml"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "data-csv-to-sql",
+   "title": "CSV / JSON to SQL INSERT & DDL Generator",
+   "description": "Infer column types and emit parameterized PostgreSQL or SQLite CREATE + INSERT scripts",
+   "category": "data_dev",
+   "input_exts": [
+    "csv",
+    "json"
+   ],
+   "output_exts": [
+    "sql"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "data-xlsx-csv",
+   "title": "Excel XLSX <-> CSV / JSON Extractor",
+   "description": "Convert spreadsheet sheets directly into clean UTF-8 CSV or JSON datasets",
+   "category": "data_dev",
+   "input_exts": [
+    "xlsx",
+    "ods",
+    "csv"
+   ],
+   "output_exts": [
+    "csv",
+    "json",
+    "xlsx"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "data-parquet-to-csv",
+   "title": "Apache Parquet to CSV / JSON Reader",
+   "description": "Inspect and export columnar Apache Parquet files to CSV or JSON",
+   "category": "data_dev",
+   "input_exts": [
+    "parquet"
+   ],
+   "output_exts": [
+    "csv",
+    "json"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "dev-html-markdown",
+   "title": "HTML <-> Markdown Clean Converter",
+   "description": "Convert web HTML into clean GitHub-flavored Markdown or render Markdown to HTML",
+   "category": "data_dev",
+   "input_exts": [
+    "html",
+    "md"
+   ],
+   "output_exts": [
+    "md",
+    "html"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "arc-zip-pack-unpack",
+   "title": "Streaming ZIP Pack & Extract (OPFS)",
+   "description": "Create or extract multi-GB ZIP archives directly in browser OPFS without RAM spikes",
+   "category": "archive_crypto",
+   "input_exts": [
+    "zip"
+   ],
+   "output_exts": [
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "arc-tar-zstd",
+   "title": "TAR.GZ & Zstandard Archive Converter",
+   "description": "Compress and extract TAR, GZIP, and ZSTD archives at native Rust speeds",
+   "category": "archive_crypto",
+   "input_exts": [
+    "tar",
+    "gz",
+    "zst",
+    "zip"
+   ],
+   "output_exts": [
+    "zst",
+    "gz",
+    "tar",
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "arc-7z-rar-to-zip",
+   "title": "7z & RAR to Universal ZIP Converter",
+   "description": "Unpack 7-Zip and RAR archives safely and repackage as standard ZIP",
+   "category": "archive_crypto",
+   "input_exts": [
+    "7z",
+    "rar"
+   ],
+   "output_exts": [
+    "zip",
+    "zst"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "font-web-convert",
+   "title": "Web Font Converter (TTF / OTF / WOFF / WOFF2)",
+   "description": "Compress TrueType and OpenType fonts into Brotli-backed WOFF2 web fonts",
+   "category": "archive_crypto",
+   "input_exts": [
+    "ttf",
+    "otf",
+    "woff",
+    "woff2"
+   ],
+   "output_exts": [
+    "woff2",
+    "woff",
+    "ttf",
+    "otf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "comic-cbz-pdf",
+   "title": "Comic Book Archive (CBZ / CBR <-> PDF)",
+   "description": "Convert digital comic archives between CBZ, CBR, and PDF",
+   "category": "archive_crypto",
+   "input_exts": [
+    "cbz",
+    "cbr",
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf",
+    "cbz"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "crypto-p7m-extract",
+   "title": "PKCS#7 (.p7m / .p7s) Envelope Extractor",
+   "description": "Verify and unwrap digitally signed CAdES/PKCS#7 payloads to their inner file",
+   "category": "archive_crypto",
+   "input_exts": [
+    "p7m"
+   ],
+   "output_exts": [
+    "pdf",
+    "xml",
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-to-pptx",
+   "title": "PDF to PowerPoint (PPTX)",
+   "description": "Reconstruct PDF pages into editable PPTX slides with preserved layout",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pptx"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-to-xlsx",
+   "title": "PDF Tables to Excel (XLSX)",
+   "description": "Extract ruled and borderless PDF tables into multi-sheet XLSX workbooks",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "xlsx",
+    "csv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-annotate-edit",
+   "title": "Edit & Annotate PDF",
+   "description": "Add text boxes, vector shapes, highlights, and freehand markup to PDFs",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-sign-esig",
+   "title": "Sign PDF (Visual & Cryptographic)",
+   "description": "Place drawn or typed signatures and apply PAdES X.509 digital certificates",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-organize-pages",
+   "title": "Organize, Reorder & Delete PDF Pages",
+   "description": "Rearrange page sequence, remove unwanted pages, or insert blank sheets",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-compare-diff",
+   "title": "Compare PDF Revisions (Visual & Text Diff)",
+   "description": "Highlight added, deleted, and shifted content side-by-side across two PDFs",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf",
+    "html"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-redact-burn",
+   "title": "Permanent PDF Redaction",
+   "description": "Irreversibly purge sensitive text glyphs and vector regions from PDF streams",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-crop-margins",
+   "title": "Crop PDF Page Margins",
+   "description": "Trim PDF CropBox boundaries manually or auto-crop excess white margins",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-form-fill-create",
+   "title": "PDF Interactive Form Builder & Filler",
+   "description": "Auto-detect AcroForm fields, populate values, or add fillable form widgets",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-mobile-scan",
+   "title": "Document Scan Enhancer to PDF",
+   "description": "Perspective-correct camera photos, whiten backgrounds, and compile clean PDFs",
+   "category": "pdf_docs",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "heic"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-doc-summarize",
+   "title": "AI Document Summarizer & Key Takeaways",
+   "description": "Generate structured executive summaries and bullet points from PDFs or DOCX",
+   "category": "ai_studio",
+   "input_exts": [
+    "pdf",
+    "docx",
+    "md",
+    "txt"
+   ],
+   "output_exts": [
+    "md",
+    "txt",
+    "json"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-doc-translate",
+   "title": "Layout-Preserving PDF Translator",
+   "description": "Translate PDFs across 50+ languages while keeping fonts, columns, and tables intact",
+   "category": "ai_studio",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-bates-stamp",
+   "title": "Legal Bates Numbering Stamper",
+   "description": "Apply sequential Bates prefixes and zero-padded index stamps for legal discovery",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-booklet-impose",
+   "title": "Saddle-Stitch Booklet Imposition",
+   "description": "Reorder and pair pages 2-up for folding and stapling printed booklets",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-nup-grid",
+   "title": "N-Up Multiple Pages Per Sheet",
+   "description": "Tile 2, 4, 6, or 9 PDF pages onto a single sheet for compact handouts",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-grayscale-print",
+   "title": "Convert PDF to Print Grayscale",
+   "description": "Convert color PDFs to pure black-and-white grayscale streams",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-remove-blank-pages",
+   "title": "Auto-Remove Blank Scanned Pages",
+   "description": "Detect low-ink blank pages by luminance threshold and strip them automatically",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "pdf-toc-bookmarks",
+   "title": "Auto-Generate PDF Outline Bookmarks",
+   "description": "Infer heading hierarchy by font size and inject clickable PDF bookmarks",
+   "category": "pdf_docs",
+   "input_exts": [
+    "pdf"
+   ],
+   "output_exts": [
+    "pdf"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-doc-chat-qa",
+   "title": "Document Citation Q&A Extractor",
+   "description": "Answer targeted questions over documents with exact page-number citations",
+   "category": "ai_studio",
+   "input_exts": [
+    "pdf",
+    "docx",
+    "md",
+    "txt"
+   ],
+   "output_exts": [
+    "json",
+    "md"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-invoice-table-json",
+   "title": "Invoice & Receipt Structured Extractor",
+   "description": "Parse line items, totals, dates, and vendor fields into typed JSON or CSV",
+   "category": "ai_studio",
+   "input_exts": [
+    "pdf",
+    "png",
+    "jpg"
+   ],
+   "output_exts": [
+    "json",
+    "csv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "ai-handwriting-ocr",
+   "title": "Handwriting Notes to Markdown OCR",
+   "description": "Transcribe handwritten lecture notes and forms into clean Markdown text",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp",
+    "pdf"
+   ],
+   "output_exts": [
+    "md",
+    "txt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "docx-redline-compare",
+   "title": "Word DOCX Track-Changes Comparison",
+   "description": "Compare two DOCX versions and output a redlined DOCX or HTML diff report",
+   "category": "pdf_docs",
+   "input_exts": [
+    "docx"
+   ],
+   "output_exts": [
+    "docx",
+    "html"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "bib-citation-convert",
+   "title": "Academic Citation Converter (BibTeX / RIS / JSON)",
+   "description": "Convert reference libraries across BibTeX, RIS, EndNote XML, and CSL-JSON",
+   "category": "data_dev",
+   "input_exts": [
+    "bib",
+    "ris",
+    "json"
+   ],
+   "output_exts": [
+    "bib",
+    "ris",
+    "json",
+    "md"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-app-icon-bundle",
+   "title": "iOS / Android / PWA App Icon Generator",
+   "description": "Generate all platform icon sizes plus manifest.json in one downloadable ZIP",
+   "category": "image",
+   "input_exts": [
+    "png",
+    "svg",
+    "webp"
+   ],
+   "output_exts": [
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-spritesheet-pack",
+   "title": "CSS & Game Texture Spritesheet Packer",
+   "description": "Pack multiple PNG sprites into an optimal atlas with CSS and JSON atlas maps",
+   "category": "image",
+   "input_exts": [
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-perspective-flatten",
+   "title": "4-Point Perspective Warp Flattener",
+   "description": "Rectify angled photos of whiteboards, posters, and documents into flat rectangles",
+   "category": "image",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "jpg",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-license-plate-blur",
+   "title": "Auto License Plate & Signage Privacy Blur",
+   "description": "Detect vehicle number plates and blur them automatically before publishing",
+   "category": "ai_studio",
+   "input_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "output_exts": [
+    "jpg",
+    "png",
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "img-colorblind-proof",
+   "title": "Color Blindness Accessibility Simulator",
+   "description": "Preview designs under Protanopia, Deuteranopia, and Tritanopia vision profiles",
+   "category": "image",
+   "input_exts": [
+    "png",
+    "jpg",
+    "webp"
+   ],
+   "output_exts": [
+    "png",
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-auto-cut-silence",
+   "title": "Smart Silence & Dead-Air Remover",
+   "description": "Automatically trim silent pauses from voiceovers and talking-head videos",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "mkv",
+    "mov",
+    "webm"
+   ],
+   "output_exts": [
+    "mp4",
+    "mkv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "vid-chapter-split",
+   "title": "Split Video by Embedded Chapters",
+   "description": "Export each MKV/MP4 chapter marker as an individual lossless video file in a ZIP",
+   "category": "video",
+   "input_exts": [
+    "mp4",
+    "mkv",
+    "mov"
+   ],
+   "output_exts": [
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-stem-separate",
+   "title": "AI Music Stem Separator (Vocals / Drums / Bass)",
+   "description": "Isolate vocals and instrumental stems using Demucs source separation",
+   "category": "ai_studio",
+   "input_exts": [
+    "mp3",
+    "wav",
+    "flac",
+    "m4a"
+   ],
+   "output_exts": [
+    "zip"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "aud-neural-tts",
+   "title": "Offline Neural Text-to-Speech (TTS)",
+   "description": "Synthesize natural voiceovers from TXT or Markdown via Kokoro/Piper ONNX",
+   "category": "ai_studio",
+   "input_exts": [
+    "txt",
+    "md"
+   ],
+   "output_exts": [
+    "wav",
+    "mp3",
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "data-pii-anonymize",
+   "title": "PII & Sensitive Data Redactor (CSV / JSON / TXT)",
+   "description": "Detect and mask emails, phone numbers, IDs, and card numbers before sharing datasets",
+   "category": "data_dev",
+   "input_exts": [
+    "csv",
+    "json",
+    "txt"
+   ],
+   "output_exts": [
+    "csv",
+    "json",
+    "txt"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "sec-checksum-verify",
+   "title": "Cryptographic Checksum Generator (SHA-256 / BLAKE3)",
+   "description": "Compute verifiable SHA-256, SHA-512, and BLAKE3 digests locally in WASM",
+   "category": "archive_crypto",
+   "input_exts": [
+    "zip",
+    "pdf",
+    "mp4",
+    "iso",
+    "json",
+    "txt"
+   ],
+   "output_exts": [
+    "txt",
+    "json"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "sec-binary-inspect-clean",
+   "title": "Trailing Payload & Metadata Inspector",
+   "description": "Audit files for appended polyglot data after EOF markers and strip hidden streams",
+   "category": "archive_crypto",
+   "input_exts": [
+    "jpg",
+    "png",
+    "pdf",
+    "zip"
+   ],
+   "output_exts": [
+    "json"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "dev-openapi-postman",
+   "title": "OpenAPI 3.1 <-> Postman Collection Converter",
+   "description": "Convert OpenAPI YAML/JSON specs into importable Postman v2.1 collections",
+   "category": "data_dev",
+   "input_exts": [
+    "yaml",
+    "json"
+   ],
+   "output_exts": [
+    "json",
+    "yaml"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jpg-to-png",
+   "title": "JPG to PNG Converter",
+   "description": "Convert JPG images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "live"
+  },
+  {
+   "slug": "convert-jpg-to-webp",
+   "title": "JPG to WEBP Converter",
+   "description": "Convert JPG images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "live"
+  },
+  {
+   "slug": "convert-jpg-to-avif",
+   "title": "JPG to AVIF Converter",
+   "description": "Convert JPG images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jpg-to-jxl",
+   "title": "JPG to JXL Converter",
+   "description": "Convert JPG images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jpg-to-qoi",
+   "title": "JPG to QOI Converter",
+   "description": "Convert JPG images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jpg-to-bmp",
+   "title": "JPG to BMP Converter",
+   "description": "Convert JPG images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jpg-to-tiff",
+   "title": "JPG to TIFF Converter",
+   "description": "Convert JPG images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jpg-to-gif",
+   "title": "JPG to GIF Converter",
+   "description": "Convert JPG images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jpg-to-ico",
+   "title": "JPG to ICO Converter",
+   "description": "Convert JPG images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jpg"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-png-to-jpg",
+   "title": "PNG to JPG Converter",
+   "description": "Convert PNG images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "live"
+  },
+  {
+   "slug": "convert-png-to-webp",
+   "title": "PNG to WEBP Converter",
+   "description": "Convert PNG images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "live"
+  },
+  {
+   "slug": "convert-png-to-avif",
+   "title": "PNG to AVIF Converter",
+   "description": "Convert PNG images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-png-to-jxl",
+   "title": "PNG to JXL Converter",
+   "description": "Convert PNG images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-png-to-qoi",
+   "title": "PNG to QOI Converter",
+   "description": "Convert PNG images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-png-to-bmp",
+   "title": "PNG to BMP Converter",
+   "description": "Convert PNG images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-png-to-tiff",
+   "title": "PNG to TIFF Converter",
+   "description": "Convert PNG images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-png-to-gif",
+   "title": "PNG to GIF Converter",
+   "description": "Convert PNG images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-png-to-ico",
+   "title": "PNG to ICO Converter",
+   "description": "Convert PNG images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "png"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webp-to-jpg",
+   "title": "WEBP to JPG Converter",
+   "description": "Convert WEBP images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "live"
+  },
+  {
+   "slug": "convert-webp-to-png",
+   "title": "WEBP to PNG Converter",
+   "description": "Convert WEBP images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "live"
+  },
+  {
+   "slug": "convert-webp-to-avif",
+   "title": "WEBP to AVIF Converter",
+   "description": "Convert WEBP images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webp-to-jxl",
+   "title": "WEBP to JXL Converter",
+   "description": "Convert WEBP images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webp-to-qoi",
+   "title": "WEBP to QOI Converter",
+   "description": "Convert WEBP images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webp-to-bmp",
+   "title": "WEBP to BMP Converter",
+   "description": "Convert WEBP images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webp-to-tiff",
+   "title": "WEBP to TIFF Converter",
+   "description": "Convert WEBP images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webp-to-gif",
+   "title": "WEBP to GIF Converter",
+   "description": "Convert WEBP images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webp-to-ico",
+   "title": "WEBP to ICO Converter",
+   "description": "Convert WEBP images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "webp"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-jpg",
+   "title": "AVIF to JPG Converter",
+   "description": "Convert AVIF images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-png",
+   "title": "AVIF to PNG Converter",
+   "description": "Convert AVIF images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-webp",
+   "title": "AVIF to WEBP Converter",
+   "description": "Convert AVIF images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-jxl",
+   "title": "AVIF to JXL Converter",
+   "description": "Convert AVIF images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-qoi",
+   "title": "AVIF to QOI Converter",
+   "description": "Convert AVIF images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-bmp",
+   "title": "AVIF to BMP Converter",
+   "description": "Convert AVIF images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-tiff",
+   "title": "AVIF to TIFF Converter",
+   "description": "Convert AVIF images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-gif",
+   "title": "AVIF to GIF Converter",
+   "description": "Convert AVIF images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avif-to-ico",
+   "title": "AVIF to ICO Converter",
+   "description": "Convert AVIF images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "avif"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-jpg",
+   "title": "JXL to JPG Converter",
+   "description": "Convert JXL images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-png",
+   "title": "JXL to PNG Converter",
+   "description": "Convert JXL images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-webp",
+   "title": "JXL to WEBP Converter",
+   "description": "Convert JXL images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-avif",
+   "title": "JXL to AVIF Converter",
+   "description": "Convert JXL images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-qoi",
+   "title": "JXL to QOI Converter",
+   "description": "Convert JXL images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-bmp",
+   "title": "JXL to BMP Converter",
+   "description": "Convert JXL images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-tiff",
+   "title": "JXL to TIFF Converter",
+   "description": "Convert JXL images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-gif",
+   "title": "JXL to GIF Converter",
+   "description": "Convert JXL images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-jxl-to-ico",
+   "title": "JXL to ICO Converter",
+   "description": "Convert JXL images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "jxl"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-jpg",
+   "title": "QOI to JPG Converter",
+   "description": "Convert QOI images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-png",
+   "title": "QOI to PNG Converter",
+   "description": "Convert QOI images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-webp",
+   "title": "QOI to WEBP Converter",
+   "description": "Convert QOI images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-avif",
+   "title": "QOI to AVIF Converter",
+   "description": "Convert QOI images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-jxl",
+   "title": "QOI to JXL Converter",
+   "description": "Convert QOI images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-bmp",
+   "title": "QOI to BMP Converter",
+   "description": "Convert QOI images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-tiff",
+   "title": "QOI to TIFF Converter",
+   "description": "Convert QOI images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-gif",
+   "title": "QOI to GIF Converter",
+   "description": "Convert QOI images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-qoi-to-ico",
+   "title": "QOI to ICO Converter",
+   "description": "Convert QOI images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "qoi"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-jpg",
+   "title": "BMP to JPG Converter",
+   "description": "Convert BMP images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-png",
+   "title": "BMP to PNG Converter",
+   "description": "Convert BMP images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-webp",
+   "title": "BMP to WEBP Converter",
+   "description": "Convert BMP images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-avif",
+   "title": "BMP to AVIF Converter",
+   "description": "Convert BMP images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-jxl",
+   "title": "BMP to JXL Converter",
+   "description": "Convert BMP images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-qoi",
+   "title": "BMP to QOI Converter",
+   "description": "Convert BMP images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-tiff",
+   "title": "BMP to TIFF Converter",
+   "description": "Convert BMP images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-gif",
+   "title": "BMP to GIF Converter",
+   "description": "Convert BMP images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-bmp-to-ico",
+   "title": "BMP to ICO Converter",
+   "description": "Convert BMP images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "bmp"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-jpg",
+   "title": "TIFF to JPG Converter",
+   "description": "Convert TIFF images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-png",
+   "title": "TIFF to PNG Converter",
+   "description": "Convert TIFF images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-webp",
+   "title": "TIFF to WEBP Converter",
+   "description": "Convert TIFF images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-avif",
+   "title": "TIFF to AVIF Converter",
+   "description": "Convert TIFF images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-jxl",
+   "title": "TIFF to JXL Converter",
+   "description": "Convert TIFF images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-qoi",
+   "title": "TIFF to QOI Converter",
+   "description": "Convert TIFF images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-bmp",
+   "title": "TIFF to BMP Converter",
+   "description": "Convert TIFF images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-gif",
+   "title": "TIFF to GIF Converter",
+   "description": "Convert TIFF images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-tiff-to-ico",
+   "title": "TIFF to ICO Converter",
+   "description": "Convert TIFF images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "tiff"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-jpg",
+   "title": "GIF to JPG Converter",
+   "description": "Convert GIF images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-png",
+   "title": "GIF to PNG Converter",
+   "description": "Convert GIF images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-webp",
+   "title": "GIF to WEBP Converter",
+   "description": "Convert GIF images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-avif",
+   "title": "GIF to AVIF Converter",
+   "description": "Convert GIF images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-jxl",
+   "title": "GIF to JXL Converter",
+   "description": "Convert GIF images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-qoi",
+   "title": "GIF to QOI Converter",
+   "description": "Convert GIF images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-bmp",
+   "title": "GIF to BMP Converter",
+   "description": "Convert GIF images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-tiff",
+   "title": "GIF to TIFF Converter",
+   "description": "Convert GIF images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-gif-to-ico",
+   "title": "GIF to ICO Converter",
+   "description": "Convert GIF images directly to ICO in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "gif"
+   ],
+   "output_exts": [
+    "ico"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-jpg",
+   "title": "ICO to JPG Converter",
+   "description": "Convert ICO images directly to JPG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "jpg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-png",
+   "title": "ICO to PNG Converter",
+   "description": "Convert ICO images directly to PNG in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "png"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-webp",
+   "title": "ICO to WEBP Converter",
+   "description": "Convert ICO images directly to WEBP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "webp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-avif",
+   "title": "ICO to AVIF Converter",
+   "description": "Convert ICO images directly to AVIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "avif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-jxl",
+   "title": "ICO to JXL Converter",
+   "description": "Convert ICO images directly to JXL in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "jxl"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-qoi",
+   "title": "ICO to QOI Converter",
+   "description": "Convert ICO images directly to QOI in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "qoi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-bmp",
+   "title": "ICO to BMP Converter",
+   "description": "Convert ICO images directly to BMP in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "bmp"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-tiff",
+   "title": "ICO to TIFF Converter",
+   "description": "Convert ICO images directly to TIFF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "tiff"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ico-to-gif",
+   "title": "ICO to GIF Converter",
+   "description": "Convert ICO images directly to GIF in Browser Edge Rust WASM",
+   "category": "image",
+   "input_exts": [
+    "ico"
+   ],
+   "output_exts": [
+    "gif"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp3-to-wav",
+   "title": "MP3 to WAV Audio Converter",
+   "description": "Transcode MP3 audio tracks to WAV with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "mp3"
+   ],
+   "output_exts": [
+    "wav"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp3-to-flac",
+   "title": "MP3 to FLAC Audio Converter",
+   "description": "Transcode MP3 audio tracks to FLAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "mp3"
+   ],
+   "output_exts": [
+    "flac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp3-to-ogg",
+   "title": "MP3 to OGG Audio Converter",
+   "description": "Transcode MP3 audio tracks to OGG with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "mp3"
+   ],
+   "output_exts": [
+    "ogg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp3-to-opus",
+   "title": "MP3 to OPUS Audio Converter",
+   "description": "Transcode MP3 audio tracks to OPUS with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "mp3"
+   ],
+   "output_exts": [
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp3-to-aac",
+   "title": "MP3 to AAC Audio Converter",
+   "description": "Transcode MP3 audio tracks to AAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "mp3"
+   ],
+   "output_exts": [
+    "aac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp3-to-m4a",
+   "title": "MP3 to M4A Audio Converter",
+   "description": "Transcode MP3 audio tracks to M4A with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "mp3"
+   ],
+   "output_exts": [
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-wav-to-mp3",
+   "title": "WAV to MP3 Audio Converter",
+   "description": "Transcode WAV audio tracks to MP3 with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "wav"
+   ],
+   "output_exts": [
+    "mp3"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-wav-to-flac",
+   "title": "WAV to FLAC Audio Converter",
+   "description": "Transcode WAV audio tracks to FLAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "wav"
+   ],
+   "output_exts": [
+    "flac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-wav-to-ogg",
+   "title": "WAV to OGG Audio Converter",
+   "description": "Transcode WAV audio tracks to OGG with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "wav"
+   ],
+   "output_exts": [
+    "ogg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-wav-to-opus",
+   "title": "WAV to OPUS Audio Converter",
+   "description": "Transcode WAV audio tracks to OPUS with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "wav"
+   ],
+   "output_exts": [
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-wav-to-aac",
+   "title": "WAV to AAC Audio Converter",
+   "description": "Transcode WAV audio tracks to AAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "wav"
+   ],
+   "output_exts": [
+    "aac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-wav-to-m4a",
+   "title": "WAV to M4A Audio Converter",
+   "description": "Transcode WAV audio tracks to M4A with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "wav"
+   ],
+   "output_exts": [
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-flac-to-mp3",
+   "title": "FLAC to MP3 Audio Converter",
+   "description": "Transcode FLAC audio tracks to MP3 with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "flac"
+   ],
+   "output_exts": [
+    "mp3"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-flac-to-wav",
+   "title": "FLAC to WAV Audio Converter",
+   "description": "Transcode FLAC audio tracks to WAV with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "flac"
+   ],
+   "output_exts": [
+    "wav"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-flac-to-ogg",
+   "title": "FLAC to OGG Audio Converter",
+   "description": "Transcode FLAC audio tracks to OGG with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "flac"
+   ],
+   "output_exts": [
+    "ogg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-flac-to-opus",
+   "title": "FLAC to OPUS Audio Converter",
+   "description": "Transcode FLAC audio tracks to OPUS with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "flac"
+   ],
+   "output_exts": [
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-flac-to-aac",
+   "title": "FLAC to AAC Audio Converter",
+   "description": "Transcode FLAC audio tracks to AAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "flac"
+   ],
+   "output_exts": [
+    "aac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-flac-to-m4a",
+   "title": "FLAC to M4A Audio Converter",
+   "description": "Transcode FLAC audio tracks to M4A with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "flac"
+   ],
+   "output_exts": [
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ogg-to-mp3",
+   "title": "OGG to MP3 Audio Converter",
+   "description": "Transcode OGG audio tracks to MP3 with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "ogg"
+   ],
+   "output_exts": [
+    "mp3"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ogg-to-wav",
+   "title": "OGG to WAV Audio Converter",
+   "description": "Transcode OGG audio tracks to WAV with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "ogg"
+   ],
+   "output_exts": [
+    "wav"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ogg-to-flac",
+   "title": "OGG to FLAC Audio Converter",
+   "description": "Transcode OGG audio tracks to FLAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "ogg"
+   ],
+   "output_exts": [
+    "flac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ogg-to-opus",
+   "title": "OGG to OPUS Audio Converter",
+   "description": "Transcode OGG audio tracks to OPUS with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "ogg"
+   ],
+   "output_exts": [
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ogg-to-aac",
+   "title": "OGG to AAC Audio Converter",
+   "description": "Transcode OGG audio tracks to AAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "ogg"
+   ],
+   "output_exts": [
+    "aac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-ogg-to-m4a",
+   "title": "OGG to M4A Audio Converter",
+   "description": "Transcode OGG audio tracks to M4A with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "ogg"
+   ],
+   "output_exts": [
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-opus-to-mp3",
+   "title": "OPUS to MP3 Audio Converter",
+   "description": "Transcode OPUS audio tracks to MP3 with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "opus"
+   ],
+   "output_exts": [
+    "mp3"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-opus-to-wav",
+   "title": "OPUS to WAV Audio Converter",
+   "description": "Transcode OPUS audio tracks to WAV with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "opus"
+   ],
+   "output_exts": [
+    "wav"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-opus-to-flac",
+   "title": "OPUS to FLAC Audio Converter",
+   "description": "Transcode OPUS audio tracks to FLAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "opus"
+   ],
+   "output_exts": [
+    "flac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-opus-to-ogg",
+   "title": "OPUS to OGG Audio Converter",
+   "description": "Transcode OPUS audio tracks to OGG with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "opus"
+   ],
+   "output_exts": [
+    "ogg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-opus-to-aac",
+   "title": "OPUS to AAC Audio Converter",
+   "description": "Transcode OPUS audio tracks to AAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "opus"
+   ],
+   "output_exts": [
+    "aac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-opus-to-m4a",
+   "title": "OPUS to M4A Audio Converter",
+   "description": "Transcode OPUS audio tracks to M4A with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "opus"
+   ],
+   "output_exts": [
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-aac-to-mp3",
+   "title": "AAC to MP3 Audio Converter",
+   "description": "Transcode AAC audio tracks to MP3 with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "aac"
+   ],
+   "output_exts": [
+    "mp3"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-aac-to-wav",
+   "title": "AAC to WAV Audio Converter",
+   "description": "Transcode AAC audio tracks to WAV with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "aac"
+   ],
+   "output_exts": [
+    "wav"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-aac-to-flac",
+   "title": "AAC to FLAC Audio Converter",
+   "description": "Transcode AAC audio tracks to FLAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "aac"
+   ],
+   "output_exts": [
+    "flac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-aac-to-ogg",
+   "title": "AAC to OGG Audio Converter",
+   "description": "Transcode AAC audio tracks to OGG with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "aac"
+   ],
+   "output_exts": [
+    "ogg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-aac-to-opus",
+   "title": "AAC to OPUS Audio Converter",
+   "description": "Transcode AAC audio tracks to OPUS with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "aac"
+   ],
+   "output_exts": [
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-aac-to-m4a",
+   "title": "AAC to M4A Audio Converter",
+   "description": "Transcode AAC audio tracks to M4A with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "aac"
+   ],
+   "output_exts": [
+    "m4a"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-m4a-to-mp3",
+   "title": "M4A to MP3 Audio Converter",
+   "description": "Transcode M4A audio tracks to MP3 with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "m4a"
+   ],
+   "output_exts": [
+    "mp3"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-m4a-to-wav",
+   "title": "M4A to WAV Audio Converter",
+   "description": "Transcode M4A audio tracks to WAV with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "m4a"
+   ],
+   "output_exts": [
+    "wav"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-m4a-to-flac",
+   "title": "M4A to FLAC Audio Converter",
+   "description": "Transcode M4A audio tracks to FLAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "m4a"
+   ],
+   "output_exts": [
+    "flac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-m4a-to-ogg",
+   "title": "M4A to OGG Audio Converter",
+   "description": "Transcode M4A audio tracks to OGG with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "m4a"
+   ],
+   "output_exts": [
+    "ogg"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-m4a-to-opus",
+   "title": "M4A to OPUS Audio Converter",
+   "description": "Transcode M4A audio tracks to OPUS with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "m4a"
+   ],
+   "output_exts": [
+    "opus"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-m4a-to-aac",
+   "title": "M4A to AAC Audio Converter",
+   "description": "Transcode M4A audio tracks to AAC with metadata preservation",
+   "category": "audio",
+   "input_exts": [
+    "m4a"
+   ],
+   "output_exts": [
+    "aac"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp4-to-webm",
+   "title": "MP4 to WEBM Video Converter",
+   "description": "Remux or transcode MP4 video files into WEBM container",
+   "category": "video",
+   "input_exts": [
+    "mp4"
+   ],
+   "output_exts": [
+    "webm"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp4-to-mkv",
+   "title": "MP4 to MKV Video Converter",
+   "description": "Remux or transcode MP4 video files into MKV container",
+   "category": "video",
+   "input_exts": [
+    "mp4"
+   ],
+   "output_exts": [
+    "mkv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp4-to-mov",
+   "title": "MP4 to MOV Video Converter",
+   "description": "Remux or transcode MP4 video files into MOV container",
+   "category": "video",
+   "input_exts": [
+    "mp4"
+   ],
+   "output_exts": [
+    "mov"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mp4-to-avi",
+   "title": "MP4 to AVI Video Converter",
+   "description": "Remux or transcode MP4 video files into AVI container",
+   "category": "video",
+   "input_exts": [
+    "mp4"
+   ],
+   "output_exts": [
+    "avi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webm-to-mp4",
+   "title": "WEBM to MP4 Video Converter",
+   "description": "Remux or transcode WEBM video files into MP4 container",
+   "category": "video",
+   "input_exts": [
+    "webm"
+   ],
+   "output_exts": [
+    "mp4"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webm-to-mkv",
+   "title": "WEBM to MKV Video Converter",
+   "description": "Remux or transcode WEBM video files into MKV container",
+   "category": "video",
+   "input_exts": [
+    "webm"
+   ],
+   "output_exts": [
+    "mkv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webm-to-mov",
+   "title": "WEBM to MOV Video Converter",
+   "description": "Remux or transcode WEBM video files into MOV container",
+   "category": "video",
+   "input_exts": [
+    "webm"
+   ],
+   "output_exts": [
+    "mov"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-webm-to-avi",
+   "title": "WEBM to AVI Video Converter",
+   "description": "Remux or transcode WEBM video files into AVI container",
+   "category": "video",
+   "input_exts": [
+    "webm"
+   ],
+   "output_exts": [
+    "avi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mkv-to-mp4",
+   "title": "MKV to MP4 Video Converter",
+   "description": "Remux or transcode MKV video files into MP4 container",
+   "category": "video",
+   "input_exts": [
+    "mkv"
+   ],
+   "output_exts": [
+    "mp4"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mkv-to-webm",
+   "title": "MKV to WEBM Video Converter",
+   "description": "Remux or transcode MKV video files into WEBM container",
+   "category": "video",
+   "input_exts": [
+    "mkv"
+   ],
+   "output_exts": [
+    "webm"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mkv-to-mov",
+   "title": "MKV to MOV Video Converter",
+   "description": "Remux or transcode MKV video files into MOV container",
+   "category": "video",
+   "input_exts": [
+    "mkv"
+   ],
+   "output_exts": [
+    "mov"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mkv-to-avi",
+   "title": "MKV to AVI Video Converter",
+   "description": "Remux or transcode MKV video files into AVI container",
+   "category": "video",
+   "input_exts": [
+    "mkv"
+   ],
+   "output_exts": [
+    "avi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mov-to-mp4",
+   "title": "MOV to MP4 Video Converter",
+   "description": "Remux or transcode MOV video files into MP4 container",
+   "category": "video",
+   "input_exts": [
+    "mov"
+   ],
+   "output_exts": [
+    "mp4"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mov-to-webm",
+   "title": "MOV to WEBM Video Converter",
+   "description": "Remux or transcode MOV video files into WEBM container",
+   "category": "video",
+   "input_exts": [
+    "mov"
+   ],
+   "output_exts": [
+    "webm"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mov-to-mkv",
+   "title": "MOV to MKV Video Converter",
+   "description": "Remux or transcode MOV video files into MKV container",
+   "category": "video",
+   "input_exts": [
+    "mov"
+   ],
+   "output_exts": [
+    "mkv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-mov-to-avi",
+   "title": "MOV to AVI Video Converter",
+   "description": "Remux or transcode MOV video files into AVI container",
+   "category": "video",
+   "input_exts": [
+    "mov"
+   ],
+   "output_exts": [
+    "avi"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avi-to-mp4",
+   "title": "AVI to MP4 Video Converter",
+   "description": "Remux or transcode AVI video files into MP4 container",
+   "category": "video",
+   "input_exts": [
+    "avi"
+   ],
+   "output_exts": [
+    "mp4"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avi-to-webm",
+   "title": "AVI to WEBM Video Converter",
+   "description": "Remux or transcode AVI video files into WEBM container",
+   "category": "video",
+   "input_exts": [
+    "avi"
+   ],
+   "output_exts": [
+    "webm"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avi-to-mkv",
+   "title": "AVI to MKV Video Converter",
+   "description": "Remux or transcode AVI video files into MKV container",
+   "category": "video",
+   "input_exts": [
+    "avi"
+   ],
+   "output_exts": [
+    "mkv"
+   ],
+   "status": "planned"
+  },
+  {
+   "slug": "convert-avi-to-mov",
+   "title": "AVI to MOV Video Converter",
+   "description": "Remux or transcode AVI video files into MOV container",
+   "category": "video",
+   "input_exts": [
+    "avi"
+   ],
+   "output_exts": [
+    "mov"
+   ],
+   "status": "planned"
+  }
+ ]
+}
