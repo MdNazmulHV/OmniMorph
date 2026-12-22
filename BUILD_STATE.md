@@ -44,8 +44,12 @@ catalog tools are planned, not working.
 
 ## Phase 6: Deployment and E2E - PARTIAL
 
-- GitHub Actions CI: fmt, test, clippy with warnings denied, release
-  build, CLI smoke test, web syntax and catalog check.
+- GitHub Actions CI workflow is written locally at
+  .github/workflows/ci.yml but not pushed yet: the GitHub integration
+  lacks workflows permission (403). It runs fmt, test, clippy with
+  warnings denied, release build, CLI smoke test, web checks.
+- Web app deployed on Vercel from apps/web, production READY
+  2026-12-23 at https://omnimorph.vercel.app/
 - Verified locally 2026-12-23: cargo test 11 passed, clippy clean,
   release binary 2.5 MB, PNG to JPG 127006 to 6651 bytes at quality
   80, PNG to WebP resized 160x120, JPG back to PNG, plan paths for
