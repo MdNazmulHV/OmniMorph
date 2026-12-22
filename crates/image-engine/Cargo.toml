@@ -1,0 +1,13 @@
+[package]
+name = "image-engine"
+version = "0.2.0"
+edition = "2021"
+description = "OmniMorph local image conversion engine: PNG, JPEG, WebP, GIF, BMP"
+
+[lib]
+name = "image_engine"
+path = "src/lib.rs"
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp"] }
+thiserror = "2.0.3"
