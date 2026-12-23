@@ -58,7 +58,17 @@ body {
 }
 .delta path:nth-child(2) { stroke: rgba(10, 82, 64, 0.9); }
 .delta path:nth-child(3) { stroke: rgba(0, 180, 216, 0.18); }
-.delta .sun { fill: var(--vermilion); opacity: 0.92; }
+.sun {
+  position: absolute;
+  top: 34px;
+  right: 7%;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background: var(--vermilion);
+  opacity: 0.92;
+  pointer-events: none;
+}
 .hero-inner { position: relative; padding-bottom: 58px; }
 .eyebrow {
   margin: 0 0 16px;
