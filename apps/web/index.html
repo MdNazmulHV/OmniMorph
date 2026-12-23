@@ -10,25 +10,32 @@
 </head>
 <body>
 <header class="hero">
-  <div class="wrap">
-    <p class="eyebrow">OMNIMORPH</p>
-    <h1>Convert images.<br>Files never leave your device.</h1>
-    <p class="lede">PNG, JPG and WebP conversion runs entirely in this browser tab. No upload, no account, no server copy.</p>
+  <svg class="delta" viewBox="0 0 1200 420" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-20 90 C 220 30, 420 190, 680 120 S 1080 40, 1240 110" />
+    <path d="M-20 180 C 260 110, 460 290, 740 200 S 1100 130, 1240 210" />
+    <path d="M-20 290 C 300 210, 520 390, 820 300 S 1120 240, 1240 320" />
+    <circle cx="1010" cy="86" r="52" class="sun" />
+  </svg>
+  <div class="wrap hero-inner">
+    <p class="eyebrow">OMNIMORPH <span class="eyebrow-bn">রূপান্তর</span></p>
+    <h1><span class="bn-hero">রূপ বদলাও।</span><br>Files never leave your device.</h1>
+    <p class="lede">Like a river changing course, your image changes form, right here. PNG, JPG and WebP conversion runs entirely in this browser tab. No upload, no account, no server copy.</p>
     <ul class="hero-points">
-      <li>Works offline once loaded</li>
+      <li>ফোনেই থাকে, upload নাই</li>
       <li>Batch conversion</li>
       <li>Free, no watermark</li>
     </ul>
   </div>
+  <div class="kantha-strip" aria-hidden="true"></div>
 </header>
 
 <main class="wrap">
   <section class="card" aria-labelledby="converter-title">
-    <h2 id="converter-title">Image converter</h2>
+    <h2 id="converter-title">Image converter <span class="bn-sub">ছবি বদলাও</span></h2>
 
     <div id="dropzone" class="dropzone" tabindex="0" role="button"
          aria-label="Drop images here, or press Enter to choose files">
-      <p class="dropzone-title">Drop images here</p>
+      <p class="dropzone-title">এখানে ছবি ফেলো <span class="dropzone-en">Drop images here</span></p>
       <p class="dropzone-sub">or</p>
       <label class="btn btn-primary" for="file-input">Choose files</label>
       <input id="file-input" type="file" accept="image/png,image/jpeg,image/webp,image/gif,image/bmp,image/avif,image/*" multiple hidden>
@@ -106,8 +113,8 @@
 
 <footer class="footer">
   <div class="wrap">
-    <p><strong>OmniMorph</strong> - files never leave your device.</p>
-    <p class="footer-sub">Phase 1 kernel and browser converter. The wider tool registry is planned work, labelled as planned above.</p>
+    <p><strong>OmniMorph রূপান্তর</strong> - ফাইল তোমার ডিভাইসেই থাকে।</p>
+    <p class="footer-sub">Made in Bangladesh. Rust kernel, browser converter, honest catalog: planned tools are labelled planned, never dressed as done.</p>
   </div>
 </footer>
 
