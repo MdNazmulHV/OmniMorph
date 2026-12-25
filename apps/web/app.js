@@ -423,3 +423,45 @@ els["catalog-status"].addEventListener("change", renderCatalog);
 updateQualityState();
 render();
 loadCatalog();
+
+/* Mobile app: offline shell, install prompt, bottom navigation */
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+
+var deferredInstall = null;
+var installBtn = document.getElementById("install-btn");
+window.addEventListener("beforeinstallprompt", function (event) {
+  event.preventDefault();
+  deferredInstall = event;
+  if (installBtn) installBtn.hidden = false;
+});
+if (installBtn) {
+  installBtn.addEventListener("click", function () {
+    if (!deferredInstall) return;
+    deferredInstall.prompt();
+    deferredInstall.userChoice.then(function () {
+      deferredInstall = null;
+      installBtn.hidden = true;
+    });
+  });
+}
+
+(function () {
+  var links = document.querySelectorAll(".bottom-nav a");
+  if (!links.length || !("IntersectionObserver" in window)) return;
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      links.forEach(function (link) {
+        link.classList.toggle("active", link.getAttribute("data-nav") === entry.target.id);
+      });
+    });
+  }, { rootMargin: "-40% 0px -55% 0px" });
+  ["converter", "catalog", "how"].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) observer.observe(el);
+  });
+})();
