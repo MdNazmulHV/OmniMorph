@@ -424,6 +424,16 @@ els["catalog-search"].addEventListener("input", renderCatalog);
 els["catalog-category"].addEventListener("change", renderCatalog);
 els["catalog-status"].addEventListener("change", renderCatalog);
 
+document.querySelectorAll(".format-chips .chip").forEach(function (chip) {
+  chip.addEventListener("click", function () {
+    els["format"].value = chip.getAttribute("data-format");
+    document.querySelectorAll(".format-chips .chip").forEach(function (c) {
+      c.classList.toggle("active", c === chip);
+    });
+    updateQualityState();
+  });
+});
+
 updateQualityState();
 render();
 loadCatalog();
