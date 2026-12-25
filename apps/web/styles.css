@@ -528,3 +528,12 @@ body.has-converted #convert-all:not(:disabled) {
   .dropzone { padding: 28px 16px 24px; }
   .dropzone .btn-primary { width: 100%; font-size: 1.18rem; }
 }
+.more-options summary {
+  font-weight: 800;
+  color: var(--river);
+  cursor: pointer;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+}
+.more-options label { display: block; font-weight: 700; margin: 8px 0; }
