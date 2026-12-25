@@ -264,6 +264,10 @@ function render() {
   els["convert-all"].disabled = items.length === 0;
   els["download-all"].disabled = doneCount === 0;
   els["clear-all"].disabled = items.length === 0;
+  document.body.classList.toggle("has-files", items.length > 0);
+  document.body.classList.toggle("has-converted", doneCount > 0);
+  els["convert-all"].textContent = items.length ? "Convert " + items.length + (items.length === 1 ? " file" : " files") : "Convert all";
+  els["download-all"].textContent = doneCount ? "Download " + doneCount + " converted" : "Download all converted";
   els["summary"].textContent = items.length === 0 ? "" :
     items.length + " file" + (items.length === 1 ? "" : "s") +
     (doneCount ? ", " + doneCount + " converted" : "") +
@@ -424,31 +428,7 @@ updateQualityState();
 render();
 loadCatalog();
 
-/* Mobile app: offline shell, install prompt, bottom navigation */
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", function () {
-    navigator.serviceWorker.register("sw.js").catch(function () {});
-  });
-}
-
-var deferredInstall = null;
-var installBtn = document.getElementById("install-btn");
-window.addEventListener("beforeinstallprompt", function (event) {
-  event.preventDefault();
-  deferredInstall = event;
-  if (installBtn) installBtn.hidden = false;
-});
-if (installBtn) {
-  installBtn.addEventListener("click", function () {
-    if (!deferredInstall) return;
-    deferredInstall.prompt();
-    deferredInstall.userChoice.then(function () {
-      deferredInstall = null;
-      installBtn.hidden = true;
-    });
-  });
-}
-
+/* App shell: navigation active state. No install, website only. */
 (function () {
   var links = document.querySelectorAll(".bottom-nav a");
   if (!links.length || !("IntersectionObserver" in window)) return;
