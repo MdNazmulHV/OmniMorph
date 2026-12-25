@@ -81,7 +81,7 @@ function addFiles(fileList) {
     items.push(item);
     added += 1;
   });
-  if (added > 0) render();
+  if (added > 0) { render(); convertAll(); }
 }
 
 function removeItem(id) {
@@ -186,8 +186,10 @@ function convertItem(item) {
   }).then(render);
 }
 
-function convertAll() {
-  var queue = items.filter(function (item) { return item.status !== "working"; });
+function convertAll(force) {
+  var queue = items.filter(function (item) {
+    return item.status !== "working" && (force || item.status === "ready");
+  });
   var chain = Promise.resolve();
   queue.forEach(function (item) {
     chain = chain.then(function () { return convertItem(item); });
@@ -415,7 +417,7 @@ els["file-list"].addEventListener("click", function (event) {
   if (action === "remove") removeItem(id);
 });
 
-els["convert-all"].addEventListener("click", convertAll);
+els["convert-all"].addEventListener("click", function () { convertAll(true); });
 els["download-all"].addEventListener("click", downloadAll);
 els["clear-all"].addEventListener("click", clearAll);
 els["format"].addEventListener("change", updateQualityState);
@@ -431,6 +433,17 @@ document.querySelectorAll(".format-chips .chip").forEach(function (chip) {
       c.classList.toggle("active", c === chip);
     });
     updateQualityState();
+    if (items.length) convertAll(true);
+  });
+});
+document.querySelectorAll("[data-quality]").forEach(function (chip) {
+  chip.addEventListener("click", function () {
+    els["quality"].value = chip.getAttribute("data-quality");
+    document.querySelectorAll("[data-quality]").forEach(function (c) {
+      c.classList.toggle("active", c === chip);
+    });
+    updateQualityState();
+    if (items.length) convertAll(true);
   });
 });
 
