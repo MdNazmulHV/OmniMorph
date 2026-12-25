@@ -743,3 +743,8 @@ body.has-files .actions {
   border-color: rgba(0, 180, 216, 0.4);
 }
 @media (prefers-reduced-motion: reduce) { .orb { animation: none; } }
+body.dragging .dropzone {
+  border-color: #00E5FF;
+  background: radial-gradient(420px 300px at 50% 38%, rgba(0, 229, 255, 0.30), transparent 70%);
+}
+body.dragging .orb { animation-duration: 0.8s; }
