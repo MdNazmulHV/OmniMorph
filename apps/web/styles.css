@@ -537,3 +537,56 @@ body.has-converted #convert-all:not(:disabled) {
   align-items: center;
 }
 .more-options label { display: block; font-weight: 700; margin: 8px 0; }
+
+/* Button placement by theory:
+   Fitts: primary biggest and closest to thumb or cursor rest point.
+   Hick: never more than 3 choices in one group.
+   Von Restorff: exactly one vermilion button visible at a time.
+   Thumb zone: primary bottom, destructive far and small.
+   Gestalt proximity: each download sits beside its own file. */
+.actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#download-all { order: 2; }
+#convert-all { order: 1; }
+#clear-all { order: 4; margin-left: auto; font-size: 0.88rem; padding: 8px 10px; min-height: 40px; }
+.summary { order: 3; margin: 0; font-weight: 700; color: var(--river); }
+body.has-converted #download-all { order: 1; }
+body.has-converted #convert-all { order: 2; }
+.file-buttons { display: flex; gap: 8px; align-items: center; }
+.file-buttons [data-action="download"] { order: 1; }
+.file-buttons [data-action="convert"] { order: 2; }
+.file-buttons [data-action="remove"] {
+  order: 3;
+  margin-left: auto;
+  border-color: transparent;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 0.85rem;
+  min-height: 40px;
+}
+
+@media (min-width: 761px) {
+  /* Cursor rests right: primary at the right end, biggest target. */
+  .actions { justify-content: flex-end; }
+  #clear-all { margin-left: 0; margin-right: auto; }
+  body.has-converted #download-all, body.has-files #convert-all {
+    min-height: 56px;
+    padding: 14px 32px;
+    font-size: 1.05rem;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Thumb zone: primary full width at the bottom of the sticky bar,
+     destructive last and smallest, farthest from the thumb. */
+  .actions { flex-direction: column; align-items: stretch; }
+  body.has-converted #download-all, body.has-files:not(.has-converted) #convert-all {
+    order: 5;
+    min-height: 60px;
+    font-size: 1.15rem;
+    width: 100%;
+  }
+  #clear-all { order: 6; margin-left: 0; align-self: center; }
+  .summary { order: 0; text-align: center; }
+  .file-buttons [data-action="download"] { flex: 1; min-height: 52px; }
+}
