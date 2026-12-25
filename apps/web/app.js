@@ -449,7 +449,7 @@ document.querySelectorAll("[data-quality]").forEach(function (chip) {
 
 updateQualityState();
 render();
-loadCatalog();
+/* Catalog loads only when its panel opens: faster first screen. */
 
 /* App shell: navigation active state. No install, website only. */
 (function () {
@@ -477,6 +477,32 @@ loadCatalog();
       });
       links.forEach(function (l) { l.classList.toggle("active", l === link); });
       document.querySelector("main").scrollTop = 0;
+      if (target === "catalog" && !window.__catalogLoaded) {
+        window.__catalogLoaded = true;
+        loadCatalog();
+      }
     });
   });
 })();
+
+/* Zero-thinking input: paste anywhere, drop anywhere. */
+document.addEventListener("paste", function (event) {
+  var files = [];
+  Array.prototype.forEach.call(event.clipboardData.files || [], function (f) { files.push(f); });
+  if (files.length) { event.preventDefault(); addFiles(files); }
+});
+["dragenter", "dragover"].forEach(function (name) {
+  document.addEventListener(name, function (event) {
+    event.preventDefault();
+    document.body.classList.add("dragging");
+  });
+});
+["dragleave", "drop"].forEach(function (name) {
+  document.addEventListener(name, function (event) {
+    event.preventDefault();
+    document.body.classList.remove("dragging");
+  });
+});
+document.addEventListener("drop", function (event) {
+  if (event.dataTransfer && event.dataTransfer.files.length) addFiles(event.dataTransfer.files);
+});
