@@ -590,3 +590,48 @@ body.has-converted #convert-all { order: 2; }
   .summary { order: 0; text-align: center; }
   .file-buttons [data-action="download"] { flex: 1; min-height: 52px; }
 }
+
+/* One screen minimalist app. Shafol navy and aqua in the mark. */
+.logo-mark { width: 34px; height: 34px; flex: 0 0 34px; }
+.logo-mark .logo-square { transform-origin: 32px 32px; transition: transform 0.5s ease; }
+.appbar:hover .logo-square { transform: rotate(45deg); }
+.panel-hidden { display: none !important; }
+.hero { display: none; }
+main.wrap { padding-top: 18px; }
+#converter, #catalog, #how { animation: panel-in 0.25s ease; }
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #converter, #catalog, #how { animation: none; }
+  .logo-mark .logo-square { transition: none; }
+}
+
+@media (min-width: 761px) {
+  body { height: 100dvh; overflow: hidden; display: flex; flex-direction: column; }
+  main.wrap {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow-y: auto;
+    padding-bottom: 18px;
+  }
+  #converter {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 14px 22px;
+    align-items: start;
+  }
+  #converter > h2, #converter > .steps { grid-column: 1 / -1; }
+  #converter > .dropzone { grid-row: span 3; min-height: 340px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  #converter > .settings { display: block; }
+  #converter > .settings .field, #converter > .settings .field-wide { margin-bottom: 14px; }
+  #converter > .empty-state, #converter > .file-list { grid-column: 1 / -1; max-height: 180px; overflow-y: auto; }
+  footer { display: none; }
+}
+
+@media (max-width: 760px) {
+  main.wrap { padding-top: 12px; }
+  #converter > h2 { font-size: 1.35rem; }
+}
