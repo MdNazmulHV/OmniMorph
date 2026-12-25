@@ -455,3 +455,76 @@ body.has-converted #convert-all:not(:disabled) {
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* Zero-thinking use: converter first, choices as big visible chips. */
+.hero-inner { padding-top: 30px; padding-bottom: 34px; }
+.lede { max-width: 52ch; }
+.steps {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+  padding: 0;
+  margin: 4px 0 18px;
+}
+.steps li {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff3d6;
+  border: 2px dashed rgba(255, 183, 3, 0.7);
+  border-radius: 14px;
+  padding: 9px 12px;
+  font-weight: 800;
+  color: var(--river-deep);
+}
+.steps span {
+  width: 26px; height: 26px; flex: 0 0 26px;
+  display: grid; place-items: center;
+  background: var(--vermilion);
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 0.9rem;
+}
+.field-label { display: block; font-weight: 800; margin-bottom: 8px; color: var(--river-deep); }
+.format-chips { display: flex; gap: 8px; }
+.chip {
+  flex: 1;
+  min-height: 58px;
+  border: 2px solid #cfe3d6;
+  background: #fffdf7;
+  border-radius: 16px;
+  font: inherit;
+  font-weight: 900;
+  font-size: 1.05rem;
+  color: var(--river-deep);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+}
+.chip small { font-weight: 700; font-size: 0.74rem; color: #52796b; }
+.chip:active { transform: scale(0.97); }
+.chip:focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; }
+.chip.active {
+  background: var(--river);
+  border-color: var(--river);
+  color: #fff8ec;
+  box-shadow: 0 8px 18px rgba(6, 59, 46, 0.28);
+}
+.chip.active small { color: var(--marigold); }
+.dropzone { padding: 34px 20px 28px; }
+.dropzone-title { font-size: 1.5rem; }
+
+@media (max-width: 760px) {
+  .hero-inner { padding-top: 22px; padding-bottom: 26px; }
+  .bn-hero { font-size: 2.5rem; }
+  .hero-points { display: none; }
+  .steps li { padding: 8px 8px; font-size: 0.88rem; gap: 6px; }
+  .steps span { width: 23px; height: 23px; flex-basis: 23px; }
+  .dropzone { padding: 28px 16px 24px; }
+  .dropzone .btn-primary { width: 100%; font-size: 1.18rem; }
+}
