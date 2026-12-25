@@ -467,4 +467,16 @@ loadCatalog();
     var el = document.getElementById(id);
     if (el) observer.observe(el);
   });
+  /* One screen app: nav switches panels, nothing scrolls away. */
+  links.forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      var target = link.getAttribute("data-nav");
+      ["converter", "catalog", "how"].forEach(function (id) {
+        document.getElementById(id).classList.toggle("panel-hidden", id !== target);
+      });
+      links.forEach(function (l) { l.classList.toggle("active", l === link); });
+      document.querySelector("main").scrollTop = 0;
+    });
+  });
 })();
