@@ -2,11 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#03241b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OmniMorph">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>OmniMorph - Local Image Converter</title>
 <meta name="description" content="Convert PNG, JPG and WebP images in your browser. Files never leave your device. No upload, no account.">
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A192F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='none' stroke='%2300B4D8' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="icon-192.png">
 </head>
 <body>
 <header class="hero">
@@ -17,7 +24,6 @@
   </svg>
   <div class="sun" aria-hidden="true"></div>
   <div class="wrap hero-inner">
-    <p class="eyebrow">OMNIMORPH <span class="eyebrow-bn">রূপান্তর</span></p>
     <h1><span class="bn-hero">রূপ বদলাও।</span><br>Files never leave your device.</h1>
     <p class="lede">Like a river changing course, your image changes form, right here. PNG, JPG and WebP conversion runs entirely in this browser tab. No upload, no account, no server copy.</p>
     <ul class="hero-points">
@@ -25,12 +31,13 @@
       <li>Batch conversion</li>
       <li>Free, no watermark</li>
     </ul>
+    <button id="install-btn" class="btn btn-install" type="button" hidden>Install app</button>
   </div>
   <div class="kantha-strip" aria-hidden="true"></div>
 </header>
 
 <main class="wrap">
-  <section class="card" aria-labelledby="converter-title">
+  <section class="card" id="converter" aria-labelledby="converter-title">
     <h2 id="converter-title">Image converter <span class="bn-sub">ছবি বদলাও</span></h2>
 
     <div id="dropzone" class="dropzone" tabindex="0" role="button"
@@ -73,7 +80,7 @@
     <ul id="file-list" class="file-list"></ul>
   </section>
 
-  <section class="card" aria-labelledby="catalog-title">
+  <section class="card" id="catalog" aria-labelledby="catalog-title">
     <h2 id="catalog-title">Tool catalog</h2>
     <p class="catalog-intro">
       The OmniMorph registry lists <strong id="catalog-total">280</strong> planned tools.
@@ -104,7 +111,7 @@
     <ul id="catalog-list" class="catalog-list"></ul>
   </section>
 
-  <section class="card note-card" aria-labelledby="privacy-title">
+  <section class="card note-card" id="how" aria-labelledby="privacy-title">
     <h2 id="privacy-title">How it works</h2>
     <p>Your browser decodes each image, redraws it on a canvas at the size you chose, and encodes the result as PNG, JPG or WebP. The file is created on your device and downloaded from memory. OmniMorph has no upload endpoint for this converter.</p>
     <p>Metadata such as EXIF and GPS is not copied into converted files. Transparency is kept for PNG and WebP, and flattened onto white for JPG.</p>
@@ -118,6 +125,11 @@
   </div>
 </footer>
 
+<nav class="bottom-nav" aria-label="OmniMorph">
+  <a href="#converter" data-nav="converter" class="active"><span class="nav-icon" aria-hidden="true">&#8646;</span>Convert</a>
+  <a href="#catalog" data-nav="catalog"><span class="nav-icon" aria-hidden="true">&#9776;</span>Catalog</a>
+  <a href="#how" data-nav="how"><span class="nav-icon" aria-hidden="true">&#9432;</span>How</a>
+</nav>
 <script src="app.js"></script>
 </body>
 </html>
