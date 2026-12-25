@@ -35,7 +35,7 @@
     <h2 id="converter-title">Image converter <span class="bn-sub">ছবি বদলাও</span></h2>
     <ol class="steps" aria-label="How it works">
       <li><span>1</span>ছবি দাও</li>
-      <li><span>2</span>Format বাছো</li>
+      <li><span>2</span>নিজেই convert</li>
       <li><span>3</span>Download</li>
     </ol>
 
@@ -63,14 +63,21 @@
         </select>
       </div>
       <div class="field field-wide">
-        <label for="quality">Quality <span id="quality-value" class="quality-value">85</span></label>
-        <input id="quality" type="range" min="10" max="100" step="1" value="85">
-        <p id="quality-note" class="field-note">Applies to JPG and WebP. PNG is lossless.</p>
+        <span class="field-label">Quality</span>
+        <div class="format-chips" role="group" aria-label="Quality">
+          <button type="button" class="chip" data-quality="60">ছোট<small>fast share</small></button>
+          <button type="button" class="chip active" data-quality="85">Balance<small>সবার জন্য</small></button>
+          <button type="button" class="chip" data-quality="100">সেরা<small>big file</small></button>
+        </div>
+        <input id="quality" type="range" min="10" max="100" step="1" value="85" hidden>
+        <span id="quality-value" hidden>85</span>
+        <p id="quality-note" class="field-note">PNG-তে quality লাগে না, এমনিতেই সেরা।</p>
       </div>
-      <div class="field">
-        <label for="max-width">ছোট করবে? Max width px, optional</label>
+      <details class="field more-options">
+        <summary>আরো option, দরকার হলে</summary>
+        <label for="max-width">ছোট করবে? Max width px</label>
         <input id="max-width" type="number" min="1" step="1" placeholder="No resize">
-      </div>
+      </details>
     </div>
 
     <div class="actions">
